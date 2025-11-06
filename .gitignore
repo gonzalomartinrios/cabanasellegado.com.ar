@@ -1,0 +1,8 @@
+*.php
+vendor/*
+.OLD/*
+*.gz
+home/*
+routes/*
+views/*
+includes/*

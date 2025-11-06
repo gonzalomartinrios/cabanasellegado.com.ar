@@ -1,0 +1,92 @@
+{
+	"cabanas": [
+		{
+			"nombreCabana": "Legado I",
+			"img": "legado-01",
+			"mts": "28",
+			"habitaciones": "1 habitacion",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama doble, ",
+			"cama3": "1 Cama individual",
+			"link": "legado-01"
+		},
+		{
+			"nombreCabana": "Legado II",
+			"img": "legado-02",
+			"mts": "25",
+			"habitaciones": "1 habitacion",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama individual",
+			"cama3": "",
+			"link": "legado-02"
+		},
+		{
+			"nombreCabana": "Legado III",
+			"img": "legado-03",
+			"mts": "40",
+			"habitaciones": "2 habitaciones",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama doble, ",
+			"cama3": "1 Sofa cama",
+			"link": "legado-03"
+		},
+		{
+			"nombreCabana": "Legado IV",
+			"img": "legado-04",
+			"mts": "40",
+			"habitaciones": "1 habitacion",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama doble, ",
+			"cama3": "1 Sofa cama",
+			"link": "legado-04"
+		},
+		{
+			"nombreCabana": "Legado V",
+			"img": "legado-05",
+			"mts": "80",
+			"habitaciones": "3 habitaciones",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "7 Cama individual",
+			"cama3": "",
+			"link": "legado-05"
+		},
+		{
+			"nombreCabana": "Legadito",
+			"img": "legadito",
+			"mts": "20",
+			"habitaciones": "1 habitacion",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial",
+			"cama2": "",
+			"cama3": "",
+			"link": "legadito"
+		},
+		{
+			"nombreCabana": "Legado VII",
+			"img": "legado-07",
+			"mts": "35",
+			"habitaciones": "2 habitaciones",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama doble, ",
+			"cama3": "1 Sofa cama",
+			"link": "legado-07"
+		},
+		{
+			"nombreCabana": "Legado VIII",
+			"img": "legado-08",
+			"mts": "45",
+			"habitaciones": "2 habitaciones",
+			"view": "Vista a las montañas",
+			"cama1": "1 Cama matrimonial, ",
+			"cama2": "1 Cama doble, ",
+			"cama3": "1 Cama individual",
+			"link": "legado-08"
+		}
+	]
+}

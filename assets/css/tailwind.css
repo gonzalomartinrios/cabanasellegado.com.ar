@@ -1,0 +1,38 @@
+@font-face {
+	font-family: Palatino;
+	src: url('../fonts/palatino.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: Palatino;
+	src: url('../fonts/palatino-b.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+
+.responsive {
+	@apply px-6 mx-auto sm:px-0 sm:max-w-xl md:max-w-2xl lg:max-w-4xl xl:max-w-5xl;
+}
+
+.h3 {
+	@apply text-lg font-semibold leading-6 tracking-super uppercase text-cyan;
+}
+
+.h2 {
+	@apply mt-8 text-4xl font-semibold font-palatino;
+}
+
+.card-service {
+	@apply flex flex-col items-center p-5 mt-4 border-2 border-gray-200;
+}
+
+.card-cabana {
+	@apply flex flex-col justify-start overflow-hidden pb-12 mt-4 mx-auto;
+}
+
+@tailwind utilities;
