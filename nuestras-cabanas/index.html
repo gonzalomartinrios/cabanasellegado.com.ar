@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Nuestras Cabañas</title>
+		<link rel="stylesheet" href="/assets/css/style.css" />
+		<link rel="stylesheet" href="/assets/css/custom.css" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!--Favicon-->
+		<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="/assets/img/favicon/site.webmanifest">
+		<link rel="shortcut icon" href="/assets/img/favicon/favicon.ico">
+		<meta name="msapplication-TileColor" content="#00a300">
+		<meta name="msapplication-config" content="/assets/img/favicon/browserconfig.xml">
+		<meta name="theme-color" content="#ffffff">
+		<!--Opengraph-->
+		<meta property="og:url"           content="https://cabanasellegado.com.ar" />
+		<meta property="og:type"          content="website" />
+		<meta property="og:title"         content="Cabañas El Legado" />
+		<meta property="og:description"   content="Disfrutá Los Molles rodeado de naturaleza." />
+		<meta property="og:image"         content="/assets/img/cabana-01.png" />
+
+	</head>
+	<body class="text-gray-700 bg-gray-100 font-raleway">
+		<!-- Header -->
+		<section id="top" class="relative overflow-hidden">
+			<?php include 'header.php';?>
+			<!-- Swiper -->
+			<div class="relative flex items-center justify-center h-56 md:h-160 font-montserrat bg-header">
+				<div class="w-full max-w-lg mx-auto md:max-w-7xl sm:w-4/5 top-1/2">
+					<div class="container flex flex-col items-center justify-center h-full mt-10 space-y-24 text-center text-white lg:space-y-16 responsive">
+						<h1 class="text-4xl font-semibold md:text-6xl xl:text-6xl 2xl:text-8xl font-palatino">Nuestras cabañas</h1>
+					</div>
+				</div>
+			</div>
+	
+		</section>
+		<!-- Seccion Nuestras cabañas -->
+
+		<section id="nuestras-cabanas" class="container mt-10 mb-20 responsive">
+			<div id="nuestras-cabanas-cards" class="">
+				<!-- Aqui ocurre la inyeccion desde datos.json -->
+			</div>
+		</section>
+
+		<!-- Testimonios -->
+		<?php include 'testimonios.php';?>
+
+		<!-- Footer -->
+		<?php include 'footer-legado.php';?>
+		
+		<?php include 'whatsapp-button.php';?>
+		<script src="/assets/js/mobile-menu.js"></script>
+		<script src="/assets/js/cabanas.js"></script>
+	</body>
+</html>

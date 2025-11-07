@@ -1,0 +1,23 @@
+# Redirects para URLs limpias - Cloudflare Pages
+
+# El Legado - Nuestras Cabañas
+/nuestras-cabanas /nuestras-cabanas/ 301
+/nuestras-cabanas/legadito /nuestras-cabanas/legadito/ 301
+/nuestras-cabanas/legado-01 /nuestras-cabanas/legado-01/ 301
+/nuestras-cabanas/legado-02 /nuestras-cabanas/legado-02/ 301
+/nuestras-cabanas/legado-03 /nuestras-cabanas/legado-03/ 301
+/nuestras-cabanas/legado-04 /nuestras-cabanas/legado-04/ 301
+/nuestras-cabanas/legado-05 /nuestras-cabanas/legado-05/ 301
+/nuestras-cabanas/legado-07 /nuestras-cabanas/legado-07/ 301
+/nuestras-cabanas/legado-08 /nuestras-cabanas/legado-08/ 301
+
+# El Legado - Otras páginas
+/actividades /actividades/ 301
+/contacto /contacto/ 301
+
+# Los Chañares
+/los-chanares /los-chanares/ 301
+/los-chanares/nuestras-casas /los-chanares/nuestras-casas/ 301
+/los-chanares/nuestras-casas/chanares-01 /los-chanares/nuestras-casas/chanares-01/ 301
+/los-chanares/nuestras-casas/chanares-02 /los-chanares/nuestras-casas/chanares-02/ 301
+/los-chanares/actividades /los-chanares/actividades/ 301
